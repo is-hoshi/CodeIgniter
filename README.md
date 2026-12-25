@@ -45,6 +45,26 @@ git push -u origin php8-compatible
 
 そしてコマンドラインから以下のようにcomposerを実行します。
 
+### 初回の環境構築
+
+```bash
+composer install
+```
+
+### 全パッケージの更新
+
+```bash
+composer update
+```
+
+### 独自コアのみの更新
+
 ```bash
 composer update codeigniter/framework
+```
+
+### 本番環境への導入
+
+```bash
+composer install --no-dev
 ```
